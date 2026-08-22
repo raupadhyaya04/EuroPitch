@@ -1,9 +1,4 @@
 import Raj from "../../assets/Raj.png";
-import Arya from "../../assets/Arya.png";
-import David from "../../assets/David.png";
-import Nicolas from "../../assets/Nicolas.png";
-import Anshuman from "../../assets/Anshuman.png";
-import Ivanna from "../../assets/Ivanna.png";
 
 const About = () => (
     <section className="container page">
@@ -25,33 +20,27 @@ const About = () => (
         <p>Our Committee is made up of many passionate students, eager to help shape the future of European Finance Societies.</p>
 
         <div className="committee-members">
-        <div className="member-card">
-            <img src={Raj} alt="Raj Upadhyaya" className="member-photo" />
-            <div className="member-info">
-            <h4>Raj Aryan Upadhyaya, <br/> Trinity College Dublin</h4>
-            <p>Founder</p>
+            <div className="member-card">
+                <img src={Raj} alt="Raj Upadhyaya" className="member-photo" />
+                <div className="member-info">
+                    <h4>Raj Aryan Upadhyaya, <br/> Trinity College Dublin</h4>
+                    <p>Founder</p>
+                </div>
             </div>
-        </div>
-        <div className="member-card">
-            <img src={David} alt="David Marshall" className="member-photo" />
-            <div className="member-info">
-            <h4>More members coming soon!/h4>
-            <p></p>
+            <div className="member-card">
+                <div className="member-info">
+                    <h4>More members coming soon!</h4>
+                </div>
             </div>
-        </div>
-        </div>
         </div>
 
         <div className="section-divider" />
-        
+
         <h2>Our History</h2>
         <p>
         EuroPitch was founded in April 2025, pioneered by Raj Aryan Upadhyaya of the Irish Student Managed Fund, and pushed by many other Student Finance Societies,
         with the aim, championed by students, to create a Pan-European investment competition
         that combines student learning with mutual growth between societies across Europe.
-        </p>
-        <p>
-            
         </p>
     </section>
 );
