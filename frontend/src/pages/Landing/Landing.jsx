@@ -46,14 +46,14 @@ const Landing = () => {
                     <div className="pdf-card">
                         <h4>For Societies</h4>
                         <p className="small muted">Why you should join your society into EuroPitch</p>
-                        <PdfEmbed src="/docs/EuroPitch Societies.pdf" title="EuroPitch Guide" />
+                        <PdfEmbed src="/docs/abg.pdf" title="EuroPitch Guide" />
                         <Link to="/societies" className="btn primary small-btn">Learn More →</Link>
                     </div>
 
                     <div className="pdf-card">
                         <h4>For Sponsors</h4>
                         <p className="small muted">What you should know about us</p>
-                        <PdfEmbed src="/docs/EuroPitch Sponsors.pdf" title="EuroPitch Sponsors" />
+                        <PdfEmbed src="/docs/ebf.pdf" title="EuroPitch Sponsors" />
                         <Link to="/sponsors" className="btn primary small-btn">Learn More →</Link>
                     </div>
                 </div>
@@ -61,7 +61,7 @@ const Landing = () => {
 
             {/* Registered teams section */}
             <div className="registered container">
-                <h2>Registered teams</h2>
+                <h2>Registered teams [25/26]</h2>
                 <p className="muted">
                     Many teams from universities across Europe have already registered.
                 </p>

@@ -9,14 +9,14 @@ const About = () => (
     <section className="container page">
         <h2>About EuroPitch</h2>
         <p>
-        EuroPitch exists to bridge the gap between academic stock pitching and real‑world markets.
+        EuroPitch exists to bridge the gap between academic stock pitching and real-world markets.
         Societies host their own selection rounds, finalists trade during an online phase, and
         teams finally present their approach at our annual conference.
         </p>
         <ul className="bullets">
-        <li>Educational focus — workshops and resources for each stage.</li>
-        <li>Pan‑European reach — rotating host country based on the champions.</li>
-        <li>Career‑ready skills — research, risk management, and communication.</li>
+        <li>Educational focus: workshops and resources for each stage.</li>
+        <li>Pan-European reach: rotating host country based on the champions.</li>
+        <li>Career-ready skills: research, risk management, and communication.</li>
         </ul>
 
         <div className="section-divider" />
@@ -29,29 +29,16 @@ const About = () => (
             <img src={Raj} alt="Raj Upadhyaya" className="member-photo" />
             <div className="member-info">
             <h4>Raj Aryan Upadhyaya, <br/> Trinity College Dublin</h4>
-            <p>EuroPitch Founder & President, <br/> ISMF Founder & Co-CEO</p>
+            <p>Founder</p>
             </div>
         </div>
         <div className="member-card">
             <img src={David} alt="David Marshall" className="member-photo" />
             <div className="member-info">
-            <h4>David Marshall, <br/> University College London</h4>
-            <p>EuroPitch Co-Head of Outreach,<br/>MFG President</p>
+            <h4>More members coming soon!/h4>
+            <p></p>
             </div>
         </div>
-        <div className="member-card">
-            <img src={Anshuman} alt="Anshuman Sowmyanarayan" className="member-photo" />
-            <div className="member-info">
-            <h4>Anshuman Sowmyanarayan, <br/> EM Lyon</h4>
-            <p>EuroPitch Co-Head of Outreach & Head of Brand.</p>
-            </div>
-        </div>
-        <div className="member-card">
-            <img src={Arya} alt="Arya Wadivkar" className="member-photo" />
-            <div className="member-info">
-            <h4>Arya Wadivkar, <br/> University of Warwick</h4>
-            <p>EuroPitch Head of Logistics & Finance, <br/> WTS President</p>
-            </div>
         </div>
         </div>
 
@@ -60,12 +47,11 @@ const About = () => (
         <h2>Our History</h2>
         <p>
         EuroPitch was founded in April 2025, pioneered by Raj Aryan Upadhyaya of the Irish Student Managed Fund, and pushed by many other Student Finance Societies,
-        with the aim, championed by students, to create a Pan‑European investment competition
+        with the aim, championed by students, to create a Pan-European investment competition
         that combines student learning with mutual growth between societies across Europe.
         </p>
         <p>
-        The inaugural EuroPitch competition will take place during the 2025–26 academic year,
-        with the final conference scheduled for March 2026 in England.
+            
         </p>
     </section>
 );
